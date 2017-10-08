@@ -1,11 +1,34 @@
-Welcome to the specialization-store wiki!
+The specialization store system provides a new kind of function,
+called a store function, whose behavior is determined by the *types*
+of objects given as arguments to the store function.
 
-The specialisation store system defines a new type of function, called a store function, whose behavior is a selected according to the _types_ of the objects given as arguments to the store function.
+Associated with each store function is a set of *specialization*
+objects. Each specialization encapsulates behavior and the domain for
+which the behavior is defined.
 
-The major differences between a store function and common lisp's
-generic function are:
+A premise of specialization store is that all specializations should
+perform the same task. Specializations should only differ in how the
+task is performed. This premise resolves ambiguities that arise when
+using types, rather than classes, to select the most specific
+specialization to apply.
+
+Specialization store is a major component of a related system,
+the
+[template-function system](https://github.com/markcox80/template-function/). A
+wiki page in this project
+outlines
+[one of the problems](https://github.com/markcox80/template-function/wiki/Motivating-the-Template-Function-System) the
+specialization store system was designed to address.
+
+The following list summarizes the major differences between a store
+function and common lisp's
+[generic function](http://www.lispworks.com/documentation/HyperSpec/Body/07_f.htm):
 - Types rather than classes are used to select behavior.
-- Optional, rest and/or keyword arguments are considered when determining behavior.
-- Initialization forms for optional and keyword arguments are part of the store function's state.
+- Optional, rest and/or keyword arguments are considered when
+  determining behavior.
+- Initialization forms for optional and keyword arguments are part of
+  the state of a store function.
 - Support for compile time optimizations.
 - No support for method/specialization combination.
+- No support for argument precedence.
+- No support for class precedence.
