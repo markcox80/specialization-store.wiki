@@ -34,3 +34,4 @@ function and common lisp's
 - No support for class precedence.
 
 # Tutorials
+1. [An Introduction](https://github.com/markcox80/specialization-store/wiki/Tutorial-1:-An-Introduction)
