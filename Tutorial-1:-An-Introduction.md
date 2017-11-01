@@ -25,9 +25,9 @@ following code
 (defstore naxpy (a x y))
 ```
 
-The behavior of a store function is determined by the class of store
-function, the type of arguments given to the function and the set of
-specializations added to the store function.
+The behavior of a store function is determined by the store function object,
+the type of arguments given to the function and the set of specializations
+added to the store function.
 
 A specialization encapsulates a function, a domain for which the
 function is defined and the result type of the function.
