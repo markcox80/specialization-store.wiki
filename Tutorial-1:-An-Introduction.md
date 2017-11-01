@@ -90,8 +90,8 @@ specialization.
 ```
 
 Unfortunately, it is undefined which specialization a store function
-applies in situations where the *(satisfies zerop)* specialization and
-one of the list or array specializations are also applicable. Consider
+applies in situations where the above *(satisfies zerop)* specialization
+and one of the list or array specializations are also applicable. Consider
 the application of *naxpy* in the following example.
 
 ```lisp
