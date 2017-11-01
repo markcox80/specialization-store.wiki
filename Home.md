@@ -15,7 +15,7 @@ specialization to apply.
 Specialization store is a major component of a related system,
 the
 [template-function system](https://github.com/markcox80/template-function/). A
-wiki page in this project
+wiki page in that project
 outlines
 [one of the problems](https://github.com/markcox80/template-function/wiki/Motivating-the-Template-Function-System) the
 specialization store system was designed to address.
