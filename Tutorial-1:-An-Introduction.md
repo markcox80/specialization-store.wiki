@@ -117,7 +117,7 @@ According to step 3, it is undefined which of the two specializations
 is invoked.
 
 This highlights an important premise of the *specialization-store*
-system, specifically, *each specialization has the same effect*.
+system, specifically, *all specializations have the same effect*.
 
 The premise is broader then required but it provides easy guidance for
 the kind of problems the specialization store system is useful for
