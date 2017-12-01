@@ -35,3 +35,5 @@ function and common lisp's
 
 # Tutorials
 1. [An Introduction](https://github.com/markcox80/specialization-store/wiki/Tutorial-1:-An-Introduction)
+2. [Optional, Keyword and Rest Arguments](https://github.com/markcox80/specialization-store/wiki/Tutorial-2:-Optional,-Keyword-and-Rest-Arguments)
+3. [Compile Time Support](https://github.com/markcox80/specialization-store/wiki/Tutorial-3:-Compile-Time-Support)
